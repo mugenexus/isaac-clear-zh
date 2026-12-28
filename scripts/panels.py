@@ -126,7 +126,7 @@ def build(name):
      if not t:raise ValueError(('alt',a,u,v))
      bb=orig_sheet.crop((u,v,u+w,v+h)).getbbox() if orig_sheet else None
      box=(bb[0],bb[1],bb[2]-bb[0],bb[3]-bb[1]) if bb else (2,1,min(w-4,len(t)*16+8),h-2)
-     put(tile,t,box,16,0,False)
+     put(tile,t,box,17,2,True)
     elif key.startswith('Option Name'):
      t=options[a]
      put(tile,t,(0,0,min(w,len(t)*15+4),h),15,0,False)

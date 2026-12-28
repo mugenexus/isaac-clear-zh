@@ -95,7 +95,7 @@
 					<Frame XPosition="0" YPosition="0" XPivot="-792" YPivot="-120" XCrop="1" YCrop="1" Width="316" Height="112" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="22" Visible="true">
-					<Frame XPosition="185" YPosition="205" XPivot="-121" YPivot="25" XCrop="1373" YCrop="115" Width="201" Height="49" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="185" YPosition="205" XPivot="-121" YPivot="26" XCrop="1373" YCrop="115" Width="201" Height="52" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="false">
 					<Frame XPosition="0" YPosition="0" XPivot="16" YPivot="16" XCrop="0" YCrop="0" Width="32" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
@@ -171,10 +171,10 @@
 					<Frame XPosition="0" YPosition="0" XPivot="-792" YPivot="-120" XCrop="1" YCrop="1" Width="316" Height="112" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="22" Visible="true">
-					<Frame XPosition="182" YPosition="200" XPivot="-101" YPivot="28" XCrop="1576" YCrop="115" Width="233" Height="56" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="182" YPosition="200" XPivot="-101" YPivot="31" XCrop="1576" YCrop="115" Width="233" Height="61" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="true">
-					<Frame XPosition="212" YPosition="230" XPivot="-35" YPivot="32" XCrop="1319" YCrop="197" Width="250" Height="60" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="212" YPosition="230" XPivot="-26" YPivot="37" XCrop="1362" YCrop="197" Width="268" Height="70" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
 					<Frame XPosition="0" YPosition="0" XPivot="16" YPivot="16" XCrop="0" YCrop="0" Width="32" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
@@ -247,10 +247,10 @@
 					<Frame XPosition="0" YPosition="0" XPivot="-792" YPivot="-120" XCrop="1" YCrop="1" Width="316" Height="112" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="22" Visible="true">
-					<Frame XPosition="201" YPosition="203" XPivot="-65" YPivot="53" XCrop="1811" YCrop="115" Width="185" Height="45" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="201" YPosition="203" XPivot="-65" YPivot="55" XCrop="1811" YCrop="115" Width="185" Height="49" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="true">
-					<Frame XPosition="177" YPosition="223" XPivot="-187" YPivot="27" XCrop="1571" YCrop="197" Width="250" Height="61" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="177" YPosition="223" XPivot="-176" YPivot="32" XCrop="1632" YCrop="197" Width="272" Height="72" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
 					<Frame XPosition="0" YPosition="0" XPivot="16" YPivot="16" XCrop="0" YCrop="0" Width="32" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
@@ -323,10 +323,10 @@
 					<Frame XPosition="0" YPosition="0" XPivot="-792" YPivot="-120" XCrop="1" YCrop="1" Width="316" Height="112" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="22" Visible="true">
-					<Frame XPosition="218" YPosition="224" XPivot="-38" YPivot="28" XCrop="1" YCrop="197" Width="243" Height="60" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="218" YPosition="224" XPivot="-30" YPivot="34" XCrop="1" YCrop="197" Width="260" Height="71" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="true">
-					<Frame XPosition="250" YPosition="204" XPivot="147" YPivot="57" XCrop="1823" YCrop="197" Width="221" Height="54" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="250" YPosition="204" XPivot="147" YPivot="60" XCrop="1" YCrop="271" Width="221" Height="60" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
 					<Frame XPosition="0" YPosition="0" XPivot="16" YPivot="16" XCrop="0" YCrop="0" Width="32" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
@@ -399,13 +399,13 @@
 					<Frame XPosition="0" YPosition="0" XPivot="-792" YPivot="-120" XCrop="1" YCrop="1" Width="316" Height="112" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="22" Visible="true">
-					<Frame XPosition="214" YPosition="226" XPivot="-45" YPivot="42" XCrop="246" YCrop="197" Width="250" Height="60" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="214" YPosition="226" XPivot="-37" YPivot="48" XCrop="263" YCrop="197" Width="266" Height="72" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="true">
-					<Frame XPosition="165" YPosition="198" XPivot="-181" YPivot="29" XCrop="1" YCrop="260" Width="237" Height="57" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="165" YPosition="198" XPivot="-187" YPivot="31" XCrop="224" YCrop="271" Width="225" Height="61" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
-					<Frame XPosition="210" YPosition="233" XPivot="-45" YPivot="42" XCrop="246" YCrop="197" Width="250" Height="60" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="210" YPosition="233" XPivot="-37" YPivot="48" XCrop="263" YCrop="197" Width="266" Height="72" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				</LayerAnimations>
 			<NullAnimations />
@@ -478,7 +478,7 @@
 					<Frame XPosition="246" YPosition="198" XPivot="104" YPivot="16" XCrop="224" YCrop="624" Width="208" Height="48" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="true">
-					<Frame XPosition="217" YPosition="232" XPivot="-70" YPivot="30" XCrop="240" YCrop="260" Width="120" Height="60" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="217" YPosition="232" XPivot="-64" YPivot="33" XCrop="451" YCrop="271" Width="131" Height="66" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
 					<Frame XPosition="0" YPosition="0" XPivot="16" YPivot="16" XCrop="0" YCrop="0" Width="32" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
@@ -551,10 +551,10 @@
 					<Frame XPosition="0" YPosition="0" XPivot="-792" YPivot="-120" XCrop="1" YCrop="1" Width="316" Height="112" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="22" Visible="true">
-					<Frame XPosition="223" YPosition="221" XPivot="-61" YPivot="20" XCrop="498" YCrop="197" Width="146" Height="59" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="223" YPosition="221" XPivot="-56" YPivot="22" XCrop="531" YCrop="197" Width="156" Height="64" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="true">
-					<Frame XPosition="166" YPosition="202" XPivot="-165" YPivot="54" XCrop="362" YCrop="260" Width="249" Height="59" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="166" YPosition="202" XPivot="-176" YPivot="55" XCrop="584" YCrop="271" Width="228" Height="61" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
 					<Frame XPosition="203" YPosition="229" XPivot="16" YPivot="16" XCrop="112" YCrop="880" Width="128" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
@@ -630,7 +630,7 @@
 					<Frame XPosition="169" YPosition="198" XPivot="16" YPivot="16" XCrop="240" YCrop="832" Width="192" Height="48" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="true">
-					<Frame XPosition="209" YPosition="227" XPivot="-70" YPivot="34" XCrop="613" YCrop="260" Width="184" Height="60" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="209" YPosition="227" XPivot="-61" YPivot="39" XCrop="814" YCrop="271" Width="202" Height="70" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
 					<Frame XPosition="0" YPosition="0" XPivot="16" YPivot="16" XCrop="0" YCrop="0" Width="32" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
@@ -703,10 +703,10 @@
 					<Frame XPosition="0" YPosition="0" XPivot="-792" YPivot="-120" XCrop="1" YCrop="1" Width="316" Height="112" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="22" Visible="true">
-					<Frame XPosition="163" YPosition="200" XPivot="-181" YPivot="44" XCrop="646" YCrop="197" Width="241" Height="59" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="163" YPosition="200" XPivot="-181" YPivot="45" XCrop="689" YCrop="197" Width="241" Height="61" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="true">
-					<Frame XPosition="217" YPosition="226" XPivot="-30" YPivot="33" XCrop="799" YCrop="260" Width="248" Height="61" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="217" YPosition="226" XPivot="-20" YPivot="37" XCrop="1018" YCrop="271" Width="268" Height="70" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
 					<Frame XPosition="0" YPosition="0" XPivot="16" YPivot="16" XCrop="0" YCrop="0" Width="32" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
@@ -855,10 +855,10 @@
 					<Frame XPosition="0" YPosition="0" XPivot="-792" YPivot="-120" XCrop="1" YCrop="1" Width="316" Height="112" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="22" Visible="true">
-					<Frame XPosition="199" YPosition="212" XPivot="-53" YPivot="23" XCrop="889" YCrop="197" Width="201" Height="49" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="199" YPosition="212" XPivot="-53" YPivot="23" XCrop="932" YCrop="197" Width="201" Height="49" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="false">
-					<Frame XPosition="223" YPosition="234" XPivot="37" YPivot="30" XCrop="1049" YCrop="260" Width="186" Height="60" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="223" YPosition="234" XPivot="45" YPivot="35" XCrop="1288" YCrop="271" Width="201" Height="70" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
 					<Frame XPosition="0" YPosition="0" XPivot="16" YPivot="16" XCrop="0" YCrop="0" Width="32" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
@@ -967,10 +967,10 @@
 					<Frame XPosition="0" YPosition="0" XPivot="-792" YPivot="-120" XCrop="1" YCrop="1" Width="316" Height="112" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="22" Visible="true">
-					<Frame XPosition="148" YPosition="199" XPivot="-245" YPivot="31" XCrop="1092" YCrop="197" Width="225" Height="54" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="148" YPosition="199" XPivot="-245" YPivot="34" XCrop="1135" YCrop="197" Width="225" Height="60" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="true">
-					<Frame XPosition="208" YPosition="227" XPivot="-114" YPivot="30" XCrop="1237" YCrop="260" Width="119" Height="60" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="208" YPosition="227" XPivot="-111" YPivot="33" XCrop="1491" YCrop="271" Width="126" Height="66" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
 					<Frame XPosition="0" YPosition="0" XPivot="16" YPivot="16" XCrop="0" YCrop="0" Width="32" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
@@ -1046,7 +1046,7 @@
 					<Frame XPosition="183" YPosition="213" XPivot="16" YPivot="16" XCrop="256" YCrop="544" Width="144" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="false">
-					<Frame XPosition="222" YPosition="220" XPivot="-30" YPivot="33" XCrop="799" YCrop="260" Width="248" Height="61" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="222" YPosition="220" XPivot="-20" YPivot="37" XCrop="1018" YCrop="271" Width="268" Height="70" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
 					<Frame XPosition="0" YPosition="0" XPivot="16" YPivot="16" XCrop="0" YCrop="0" Width="32" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
@@ -1208,7 +1208,7 @@
 					<Frame XPosition="219" YPosition="225" XPivot="16" YPivot="16" XCrop="112" YCrop="608" Width="112" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="true">
-					<Frame XPosition="160" YPosition="196" XPivot="-213" YPivot="26" XCrop="1358" YCrop="260" Width="213" Height="51" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="160" YPosition="196" XPivot="-213" YPivot="29" XCrop="1619" YCrop="271" Width="213" Height="57" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
 					<Frame XPosition="0" YPosition="0" XPivot="16" YPivot="16" XCrop="0" YCrop="0" Width="32" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
@@ -1358,7 +1358,7 @@
 					<Frame XPosition="162" YPosition="202" XPivot="16" YPivot="16" XCrop="0" YCrop="704" Width="192" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="true">
-					<Frame XPosition="202" YPosition="234" XPivot="-49" YPivot="37" XCrop="1573" YCrop="260" Width="314" Height="61" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="202" YPosition="234" XPivot="-37" YPivot="43" XCrop="1" YCrop="343" Width="337" Height="74" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
 					<Frame XPosition="0" YPosition="0" XPivot="16" YPivot="16" XCrop="0" YCrop="0" Width="32" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
@@ -1432,7 +1432,7 @@
 					<Frame XPosition="244" YPosition="202" XPivot="104" YPivot="16" XCrop="224" YCrop="672" Width="208" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="23" Visible="true">
-					<Frame XPosition="250" YPosition="224" XPivot="109" YPivot="34" XCrop="1" YCrop="323" Width="250" Height="60" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
+					<Frame XPosition="250" YPosition="224" XPivot="121" YPivot="40" XCrop="340" YCrop="343" Width="274" Height="71" XScale="25.0" YScale="25.0" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
 				</LayerAnimation>
 				<LayerAnimation LayerId="24" Visible="false">
 					<Frame XPosition="0" YPosition="0" XPivot="16" YPivot="16" XCrop="0" YCrop="0" Width="32" Height="32" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false" />
